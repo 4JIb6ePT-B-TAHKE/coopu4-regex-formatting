@@ -1,0 +1,17 @@
+.coopu4-formatting-rule-setting>.setting-item-control {
+    display: flex;
+    justify-content: flex-start center;
+    /* flex-wrap: wrap; */
+}
+
+.coopu4-formatting-rule-setting>.setting-item-control input[type="text"] {
+    flex: 1 1 100px;
+    /* allows shrink and grow */
+    min-width: 50px;
+    /* prevents inputs from becoming too small */
+    box-sizing: border-box;
+}
+
+.coopu4-formatting-rule-setting>.setting-item-info {
+    flex: 0.5;
+}
